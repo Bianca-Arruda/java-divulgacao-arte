@@ -1,5 +1,14 @@
 # Sistema de Divulgação de Arte
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java_Swing-007396?style=flat&logo=java&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JDBC-4479A1?style=flat&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat&logo=apachenetbeanside&logoColor=white" />
+</p>
+
 Projeto desenvolvido em Java para a disciplina de Linguagem de Programação I, com o objetivo de cadastrar e gerenciar obras de arte, mostras artísticas e patrocinadores.
 
 ## Sobre o projeto
